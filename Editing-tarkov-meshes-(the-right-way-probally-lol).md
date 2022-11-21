@@ -1,0 +1,30 @@
+Step 1. Find a model, one thats not too big, one thats not too small, you'll wanna keep it within the 10 mb range, 
+
+Step 2. Edit the model to better fit Tarkov. Make it have removeable pistol grip, or removeable FS/RS, Muzzle, etc
+
+Step 3. Bring in your base weapon. For a pistol, use a pistol, revolver, use a revolver, for a rifle, use a rifle, etc. This will give you a basis on sizing within blender as the size in blender is the actual size in game, Make the sizes match up, make it alittle bigger if the weapon in real life is bigger, 
+
+Step 3.5. Set material name to ``m0mat``, This is Tarkov's mat name, you can do this in unity, but it has to be set to m0mat, 
+
+Step 4. APPLY YOUR TRANSFORMATIONS with CTRL + A. Make sure position, scale, rotation are selected, press enter, then export as OBJ, I havent had success with FBX, or DAE, so i would advise using obj. 
+
+Step 5. Open up unity ``2019.4.39F1`` for tarkov versions greater then 12.11.17. For lower versions, it will be ``2018.4.29F1``. IT MUST COORASPONDE WITH THE VERSION OF TARKOV, IT MUST BE EXACT OR ELSE YOU WILL CRASH, OR YOUR ITEM WILL BE DOGE. 
+
+Step 6. This step is in two parts.
+
+Step 6, Unity 2019. Click on assets, import new asset, select your obj file, once it is in your file browser, click on it in the file browser, at the bottom, set ``Mesh Compression`` to ``Low``, on the left hand side, Click apply. drag into workspace. Set rotation to 0, and X-Y-Z pos to 0.
+
+Step 6, Unity 2018. Import your obj, set rotations to 0, and set X-Y-Z pos to 0.
+
+
+Step 7. Open the build menu, click add open scenes, then click build, 
+
+Step 8. Open UABE, click open, locate your sharedassets0.assets and select your asset within UABE, click export dump, save it somewhere and remember where it saved, 
+
+Step 9. Open the bundle with the meshes of your base item, eg, glock/client_assets.bundle and find the mesh you need to edit, copy the name of it, and then open the UABE dump file you created a few moments ago, change string m_Name's value to the name you just copied, and save it. 
+
+Step 10. click import dump, and then save the bundle somewhere, 
+
+To test the bundle, drag it to the base bundle, and replace it, make sure to back it up, or you can use AKI's bundle function to replace it automatically on server start. Start the game, and look at the item, it should of changed, if you get doge, or its a hell spawn, you did something wrong, 
+
+thats all folks
