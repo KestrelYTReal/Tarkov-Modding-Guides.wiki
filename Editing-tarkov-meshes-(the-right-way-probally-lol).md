@@ -25,6 +25,14 @@ Step 9. Open the bundle with the meshes of your base item, eg, glock/client_asse
 
 Step 10. click import dump, and then save the bundle somewhere, 
 
+Step 11. Open up Tarkov bundle helper. Go through and generate new CAB-ID's for your bundles, this will pervent any interfearance with vanilla files.
+
+# Setting depentancys
+
+In order for your model to work, after being loaded, you need to set the depends in UABE, The easiest way to do this, is to open the texture bundle, the weapon container/item container and the client_assets.bundle all at the same time in UABE. After that go into the container, and click on the cab id, then the depenancys tab, you will see something like this
+![](https://media.discordapp.net/attachments/907849143878311977/1045588153026748436/image.png?width=1130&height=700)
+In the ones that have a resolve, those are the ones you want to edit where it points, this would be to your new CAB-ID's for the bundles you edited, and then generated new CAB-ID's with Tarkov bundle helper. Once you change the CAB-ID in the text box, you then set the resolve to "None" and then save the bundles, And then there is your completed bundle. 
+
 To test the bundle, drag it to the base bundle, and replace it, make sure to back it up, or you can use AKI's bundle function to replace it automatically on server start. Start the game, and look at the item, it should of changed, if you get doge, or its a hell spawn, you did something wrong, 
 
 thats all folks
